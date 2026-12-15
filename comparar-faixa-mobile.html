@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Opções para a faixa mobile — Atacado Multipreço</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--orange:#f3821c;--blue:#313096;--deep:#1b206b;--ink:#22285b;--muted:#525b83;--pale:#f7f7fb;--line:#e2e4ef}
+    *{box-sizing:border-box}
+    body{margin:0;background:#eef0f8;color:var(--ink);font:400 15px/1.5 'DM Sans',Arial,sans-serif}
+    h1,h2,h3,p{margin-top:0}
+    h1,h2,h3{font-family:Sora,Arial,sans-serif;line-height:1.18;letter-spacing:-.04em}
+    .page{width:min(1200px,calc(100% - 36px));margin:auto;padding:38px 0 56px}
+    .intro{max-width:750px;margin:0 auto 32px;text-align:center}
+    .eyebrow{color:var(--blue);font-size:.72rem;font-weight:800;letter-spacing:.16em;margin-bottom:10px}
+    h1{font-size:clamp(1.8rem,3.4vw,2.7rem);margin-bottom:12px}
+    .intro>p:last-child{color:var(--muted);margin-bottom:0}
+    .options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start}
+    .option{min-width:0;background:white;border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 18px 50px rgba(27,32,107,.07)}
+    .option-title{display:flex;align-items:center;gap:10px;margin:0 0 15px}
+    .option-number{display:grid;place-items:center;flex:none;width:30px;height:30px;border-radius:9px;background:var(--orange);color:var(--deep);font-weight:800}
+    .option-title h2{font-size:1.06rem;margin:0}
+    .option>p{font-size:.84rem;color:var(--muted);margin:14px 2px 0}
+    .phone{max-width:360px;margin:auto;overflow:hidden;border:5px solid #252a67;border-radius:24px;background:white;box-shadow:0 10px 28px rgba(27,32,107,.13)}
+    .mini-header{height:54px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;background:var(--orange)}
+    .mini-header img{width:116px;height:auto}
+    .hamburger{display:grid;gap:3px;width:20px}
+    .hamburger i{height:2px;background:var(--deep);border-radius:2px}
+    .mini-hero{height:150px;display:flex;align-items:end;padding:17px;background:linear-gradient(90deg,rgba(9,19,34,.9),rgba(9,19,34,.34)),url('assets/images/hero-variedades.jpg') center/cover;color:white}
+    .mini-hero strong{display:block;max-width:250px;font:800 1.28rem/1.18 Sora,Arial,sans-serif;letter-spacing:-.05em}
+    .mini-hero em{font-style:normal;color:var(--orange)}
+    .mini-next{padding:25px 17px 38px;background:white}
+    .mini-next small{display:block;color:var(--deep);font-size:.64rem;font-weight:800;letter-spacing:.17em;margin-bottom:12px}
+    .mini-next h3{max-width:270px;font-size:1.32rem;margin:0}
+    .icon{width:17px;height:17px;flex:none;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .info-one-wrap{padding:0 13px;background:var(--pale)}
+    .info-one{position:relative;top:-13px;margin-bottom:-13px;border-radius:12px;background:white;box-shadow:0 8px 24px rgba(27,32,107,.1);overflow:hidden}
+    .info-one .row{display:flex;align-items:center;gap:10px;min-height:53px;padding:9px 12px;border-bottom:1px solid var(--line)}
+    .info-one .row:last-child{border:0}
+    .info-one .icon{color:var(--orange)}
+    .info-one .label{flex:1;font-size:.77rem;font-weight:700;line-height:1.25}
+    .info-one .label small{display:block;color:var(--muted);font-size:.64rem;font-weight:600}
+    .info-one .value{flex:none;color:var(--deep);font-size:.91rem;font-weight:800}
+    .info-one .place{font-size:.75rem;font-weight:700}
+    .info-two-wrap{padding:0 13px 15px;background:var(--pale)}
+    .info-two{position:relative;top:-14px;margin-bottom:-14px;border:1px solid var(--line);border-radius:13px;background:white;box-shadow:0 8px 24px rgba(27,32,107,.1);overflow:hidden}
+    .info-two .pair{display:grid;grid-template-columns:1fr 1fr;padding:15px 12px 12px}
+    .info-two .pair>div{padding:0 8px}
+    .info-two .pair>div+div{border-left:1px solid var(--line)}
+    .info-two .pair .icon{color:var(--orange);margin-bottom:5px}
+    .info-two .pair small{display:block;color:var(--muted);font-size:.66rem;font-weight:700}
+    .info-two .pair strong{display:block;color:var(--deep);font:800 1.34rem/1.15 Sora,Arial,sans-serif;letter-spacing:-.05em}
+    .info-two .place{display:flex;align-items:center;gap:7px;border-top:1px solid var(--line);padding:10px 18px;color:var(--deep);font-size:.72rem;font-weight:700}
+    .info-two .place .icon{width:15px;height:15px;color:var(--orange)}
+    .info-three{background:var(--deep);color:white;padding:7px 17px}
+    .info-three .row{display:flex;align-items:center;gap:10px;min-height:45px;border-bottom:1px solid rgba(255,255,255,.18)}
+    .info-three .row:last-child{border:0}
+    .info-three .icon{color:var(--orange)}
+    .info-three .label{flex:1;font-size:.76rem;font-weight:700}
+    .info-three .value{color:var(--orange);font-size:.85rem;font-weight:800;white-space:nowrap}
+    .info-three .place{font-size:.75rem;font-weight:700}
+    .footer-note{text-align:center;color:var(--muted);font-size:.79rem;margin-top:24px}
+    .footer-note a{color:var(--blue);font-weight:800}
+    @media(max-width:1020px){.options{grid-template-columns:1fr;max-width:430px;margin:auto}.option{padding:17px}.page{padding-top:28px}}
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute"><symbol id="building" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="14" rx="1"/><path d="M8 7V3h8v4M8 11h2m4 0h2m-8 4h2m4 0h2M10 21v-3h4v3"/></symbol><symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></symbol><symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol></svg>
+  <main class="page">
+    <div class="intro"><p class="eyebrow">COMPARAÇÃO MOBILE</p><h1>Qual faixa combina mais com o site?</h1><p>Três versões para a área de pedido mínimo e localização. As molduras mostram a transição entre o início e a seção “Sobre nós”.</p></div>
+    <div class="options">
+      <article class="option">
+        <div class="option-title"><span class="option-number">1</span><h2>Linhas organizadas</h2></div>
+        <div class="phone">
+          <div class="mini-header"><img src="assets/images/logo-footer-laranja.png" alt="Atacado Multipreço"><span class="hamburger" aria-hidden="true"><i></i><i></i><i></i></span></div>
+          <div class="mini-hero"><strong>Variedade para abastecer <em>o seu negócio.</em></strong></div>
+          <div class="info-one-wrap"><div class="info-one">
+            <div class="row"><svg class="icon"><use href="#building"/></svg><span class="label">Compras com CNPJ<small>Pedido mínimo</small></span><span class="value">R$ 100</span></div>
+            <div class="row"><svg class="icon"><use href="#person"/></svg><span class="label">Compras com CPF<small>Pedido mínimo</small></span><span class="value">R$ 200</span></div>
+            <div class="row"><svg class="icon"><use href="#pin"/></svg><span class="place">São Leopoldo — RS, desde 2003</span></div>
+          </div></div>
+          <div class="mini-next"><small>QUEM SOMOS</small><h3>Uma trajetória construída em São Leopoldo.</h3></div>
+        </div>
+        <p>Leitura mais clara, com uma informação por linha e valores bem alinhados.</p>
+      </article>
+      <article class="option">
+        <div class="option-title"><span class="option-number">2</span><h2>Cartão compacto</h2></div>
+        <div class="phone">
+          <div class="mini-header"><img src="assets/images/logo-footer-laranja.png" alt="Atacado Multipreço"><span class="hamburger" aria-hidden="true"><i></i><i></i><i></i></span></div>
+          <div class="mini-hero"><strong>Variedade para abastecer <em>o seu negócio.</em></strong></div>
+          <div class="info-two-wrap"><div class="info-two">
+            <div class="pair"><div><svg class="icon"><use href="#building"/></svg><small>CNPJ · pedido mínimo</small><strong>R$ 100</strong></div><div><svg class="icon"><use href="#person"/></svg><small>CPF · pedido mínimo</small><strong>R$ 200</strong></div></div>
+            <div class="place"><svg class="icon"><use href="#pin"/></svg> São Leopoldo — RS, desde 2003</div>
+          </div></div>
+          <div class="mini-next"><small>QUEM SOMOS</small><h3>Uma trajetória construída em São Leopoldo.</h3></div>
+        </div>
+        <p>Mais curto e visual, com os dois valores em destaque e a localização abaixo.</p>
+      </article>
+      <article class="option">
+        <div class="option-title"><span class="option-number">3</span><h2>Faixa azul refinada</h2></div>
+        <div class="phone">
+          <div class="mini-header"><img src="assets/images/logo-footer-laranja.png" alt="Atacado Multipreço"><span class="hamburger" aria-hidden="true"><i></i><i></i><i></i></span></div>
+          <div class="mini-hero"><strong>Variedade para abastecer <em>o seu negócio.</em></strong></div>
+          <div class="info-three">
+            <div class="row"><svg class="icon"><use href="#building"/></svg><span class="label">CNPJ · pedido mínimo</span><span class="value">R$ 100</span></div>
+            <div class="row"><svg class="icon"><use href="#person"/></svg><span class="label">CPF · pedido mínimo</span><span class="value">R$ 200</span></div>
+            <div class="row"><svg class="icon"><use href="#pin"/></svg><span class="place">São Leopoldo — RS, desde 2003</span></div>
+          </div>
+          <div class="mini-next"><small>QUEM SOMOS</small><h3>Uma trajetória construída em São Leopoldo.</h3></div>
+        </div>
+        <p>Mantém o azul atual, mas organiza os dados em linhas simples e sem quebras estranhas.</p>
+      </article>
+    </div>
+    <p class="footer-note">Prévia de escolha; o site principal continua em <a href="index.html">Atacado Multipreço</a>.</p>
+  </main>
+</body>
+</html>
